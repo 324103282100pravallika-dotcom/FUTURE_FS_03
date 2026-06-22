@@ -84,6 +84,149 @@ export const MENU: MenuItem[] = [
     spice: 1,
     veg: true,
   },
+  {
+    id: "samosa-chaat",
+    name: "Old Delhi Samosa Chaat",
+    description:
+      "Crisp potato samosas broken over spiced chickpeas, finished with tamarind, yogurt and pomegranate.",
+    price: 220,
+    image: samosaImg,
+    category: "starters",
+    spice: 2,
+    veg: true,
+  },
+  {
+    id: "paneer-tikka",
+    name: "Kasoori Paneer Tikka",
+    description:
+      "Cottage cheese marinated in hung yogurt and kasoori methi, charred in the tandoor with peppers.",
+    price: 420,
+    image: paneerTikkaImg,
+    category: "tandoor",
+    spice: 2,
+    veg: true,
+  },
+  {
+    id: "tandoori-prawns",
+    name: "Coastal Tandoori Prawns",
+    description:
+      "Jumbo prawns in coastal spice marinade, charred over coal and served with mint-coriander chutney.",
+    price: 680,
+    image: prawnsImg,
+    category: "tandoor",
+    spice: 3,
+    veg: false,
+  },
+  {
+    id: "chicken-biryani",
+    name: "Hyderabadi Chicken Biryani",
+    description:
+      "Basmati rice layered with saffron, tender chicken and whole spices, sealed and slow-dum cooked.",
+    price: 480,
+    image: chickenBiryaniImg,
+    category: "rice",
+    spice: 2,
+    veg: false,
+  },
+  {
+    id: "veg-biryani",
+    name: "Garden Vegetable Biryani",
+    description:
+      "Seasonal vegetables and basmati cooked with saffron, mint and fried onions, served with raita.",
+    price: 360,
+    image: vegBiryaniImg,
+    category: "rice",
+    spice: 1,
+    veg: true,
+  },
+  {
+    id: "palak-paneer",
+    name: "Palak Paneer",
+    description:
+      "Fresh spinach slow-simmered with cumin and garlic, finished with farm paneer and a ghee tempering.",
+    price: 400,
+    image: palakPaneerImg,
+    category: "slow",
+    spice: 1,
+    veg: true,
+  },
+  {
+    id: "rogan-josh",
+    name: "Kashmiri Rogan Josh",
+    description:
+      "Tender lamb in a deep red gravy of Kashmiri chilies, yogurt and aromatic spices.",
+    price: 620,
+    image: roganJoshImg,
+    category: "slow",
+    spice: 2,
+    veg: false,
+  },
+  {
+    id: "roomali-roti",
+    name: "Roomali Roti",
+    description:
+      "Paper-thin whole-wheat bread hand-tossed and blistered over an inverted tawa.",
+    price: 90,
+    image: roomaliRotiImg,
+    category: "breads",
+    spice: 1,
+    veg: true,
+  },
+  {
+    id: "lachha-paratha",
+    name: "Lachha Paratha",
+    description:
+      "Layered whole-wheat paratha, flaky and crisp, brushed with ghee.",
+    price: 110,
+    image: lachhaParathaImg,
+    category: "breads",
+    spice: 1,
+    veg: true,
+  },
+  {
+    id: "gulab-jamun",
+    name: "Gulab Jamun",
+    description:
+      "Milk-solid dumplings slow-poached in cardamom-rose syrup, served warm with pistachios.",
+    price: 180,
+    image: gulabJamunImg,
+    category: "desserts",
+    spice: 1,
+    veg: true,
+  },
+  {
+    id: "rasmalai",
+    name: "Rasmalai",
+    description:
+      "Soft cheese patties bathed in chilled saffron milk, garnished with pistachios and rose petals.",
+    price: 220,
+    image: rasmalaiImg,
+    category: "desserts",
+    spice: 1,
+    veg: true,
+  },
+  {
+    id: "mango-lassi",
+    name: "Mango Lassi",
+    description:
+      "Creamy yogurt blended with Alphonso mango pulp, cardamom and a touch of rose water.",
+    price: 160,
+    image: mangoLassiImg,
+    category: "beverages",
+    spice: 1,
+    veg: true,
+  },
+  {
+    id: "masala-chai",
+    name: "Masala Chai",
+    description:
+      "House-blend black tea slow-simmered with ginger, cardamom, cloves and cinnamon.",
+    price: 80,
+    image: masalaChaiImg,
+    category: "beverages",
+    spice: 1,
+    veg: true,
+  },
 ];
 
 export const formatINR = (paise: number) =>
