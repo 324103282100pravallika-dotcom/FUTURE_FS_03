@@ -31,9 +31,13 @@ export const Route = createFileRoute("/")({
 });
 
 const CATEGORIES = [
+  { key: "starters", label: "Beginnings", caption: "Crisp, tangy, meant to share." },
   { key: "tandoor", label: "From the Tandoor", caption: "Charred, smoked, blistered at 900°." },
   { key: "slow", label: "Slowly & Gently", caption: "Patience as a spice. Hours over heat." },
+  { key: "rice", label: "Rice & Biryani", caption: "Whole-spice fragrance, sealed and steamed." },
   { key: "breads", label: "Breads & Beyond", caption: "Hand-slapped against living clay." },
+  { key: "desserts", label: "Sweet Endings", caption: "Honeyed, syrupy, slow-poached." },
+  { key: "beverages", label: "Drinks", caption: "Chilled lassis and simmered chai." },
 ] as const;
 
 function Index() {
