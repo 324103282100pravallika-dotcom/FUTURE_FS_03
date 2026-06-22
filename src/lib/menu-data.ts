@@ -3,6 +3,19 @@ import gobiImg from "@/assets/dish-gobi.jpg";
 import butterChickenImg from "@/assets/dish-butter-chicken.jpg";
 import naanImg from "@/assets/dish-naan.jpg";
 import dalImg from "@/assets/dish-dal.jpg";
+import samosaImg from "@/assets/dish-samosa.jpg";
+import paneerTikkaImg from "@/assets/dish-paneer-tikka.jpg";
+import prawnsImg from "@/assets/dish-prawns.jpg";
+import chickenBiryaniImg from "@/assets/dish-chicken-biryani.jpg";
+import vegBiryaniImg from "@/assets/dish-veg-biryani.jpg";
+import palakPaneerImg from "@/assets/dish-palak-paneer.jpg";
+import roganJoshImg from "@/assets/dish-rogan-josh.jpg";
+import roomaliRotiImg from "@/assets/dish-roomali-roti.jpg";
+import lachhaParathaImg from "@/assets/dish-lachha-paratha.jpg";
+import gulabJamunImg from "@/assets/dish-gulab-jamun.jpg";
+import rasmalaiImg from "@/assets/dish-rasmalai.jpg";
+import mangoLassiImg from "@/assets/dish-mango-lassi.jpg";
+import masalaChaiImg from "@/assets/dish-masala-chai.jpg";
 
 export type MenuItem = {
   id: string;
@@ -10,7 +23,7 @@ export type MenuItem = {
   description: string;
   price: number; // in INR
   image: string;
-  category: "tandoor" | "slow" | "breads";
+  category: "tandoor" | "slow" | "breads" | "starters" | "rice" | "desserts" | "beverages";
   spice: 1 | 2 | 3;
   veg: boolean;
 };
